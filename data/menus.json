@@ -1,0 +1,6 @@
+[
+  {"id":1,"name":"Nasi Goreng","price":20000,"stock":25,"image":"","desc":"Nasi goreng spesial."},
+  {"id":2,"name":"Mie Ayam","price":18000,"stock":30,"image":"","desc":"Mie ayam gurih."},
+  {"id":3,"name":"Sate Ayam","price":25000,"stock":20,"image":"","desc":"Sate ayam bumbu kacang."}
+]
+
